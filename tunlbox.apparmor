@@ -1,0 +1,9 @@
+{
+    "policy_groups": [
+        "camera",
+        "networking",
+        "content_exchange"
+    ],
+    "policy_version": 2404.1,
+    "template": "unconfined"
+}

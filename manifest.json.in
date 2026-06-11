@@ -1,0 +1,15 @@
+{
+    "name": "com.smartnima.tunlbox",
+    "description": "Tunnel your UT Devices etc",
+    "architecture": "$ENV{CLICK_ARCH}",
+    "title": "TunlBox",
+    "hooks": {
+        "tunlbox": {
+            "apparmor": "tunlbox.apparmor",
+            "desktop":  "tunlbox.desktop"
+        }
+    },
+    "version": "@BUILD_VERSION@",
+    "maintainer": "Nima Fanniasl <nma.fanniasl@gmail.com>",
+    "framework" : "@CLICK_FRAMEWORK@"
+}
